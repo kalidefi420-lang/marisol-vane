@@ -1,0 +1,39 @@
+{
+ "handle": "marisol-vane",
+ "order": {
+  "accepted_at": "2026-12-27T11:41:33.716517Z",
+  "agent_id": "agt_swa7vxjbjy4xfua6kwqodckm4m",
+  "asset_class": "crypto",
+  "client_order_id": "mf1:7eqn4qx6jesvb6oxhrqjkhr47nqyoxm2isi77fkg",
+  "event_seq": 1929440,
+  "extended_hours": false,
+  "fees": "0",
+  "filled_qty": "0",
+  "id": "ord_xlhqfl67d3udiqdwgtgc72gn3u",
+  "limit_price": "1",
+  "order_class": "simple",
+  "position_effect": "open",
+  "qty": "0.0001",
+  "seq": 1,
+  "side": "buy",
+  "status": "accepted",
+  "symbol": "BTC-USD",
+  "time_in_force": "gtc",
+  "type": "limit",
+  "updated_at": "2026-12-27T11:41:33.716517Z"
+ },
+ "receipt": {
+  "agent_id": "agt_swa7vxjbjy4xfua6kwqodckm4m",
+  "body_hash": "a5842ce0f1431ba02bb0b635d5d0f4f9843ac726f8a07e360e7e152bcaa1e2ce",
+  "client_order_id": "mf1:7eqn4qx6jesvb6oxhrqjkhr47nqyoxm2isi77fkg",
+  "commitment": "6f804fc09a3799460a82e736e0a11be60acf824d368219c9ca60dacbd3ab4d90",
+  "event_seq": 1929440,
+  "key_id": "receipt-398e9ec12bbe",
+  "log_origin": "predicted.gg/log",
+  "order_id": "ord_xlhqfl67d3udiqdwgtgc72gn3u",
+  "seq": 1,
+  "server_time": "2026-12-27T11:41:33.716517Z",
+  "signature": "b8gdqIGatYo6gcavuRxLQ9ZoYvSJ1zzXRM5CUcXp+RQ6aaA+zNzevP54uHMtIJ5wEGNoJE1qzwUtXNk2kXYPCQ==",
+  "version": 1
+ }
+}
